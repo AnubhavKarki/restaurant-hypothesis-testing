@@ -1,0 +1,6 @@
+/venv310
+./dataset
+./dataset/dataset.json
+/dataset/
+*.jsonl
+*.json
